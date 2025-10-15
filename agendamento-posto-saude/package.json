@@ -1,0 +1,20 @@
+{
+  "name": "agendamento-posto-saude",
+  "version": "1.0.0",
+  "description": "Projeto para agendamento de horários em um posto de saúde.",
+  "main": "src/js/app.js",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "keywords": [
+    "agendamento",
+    "posto de saúde",
+    "consultas"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

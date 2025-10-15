@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento de Consultas - Posto de Saúde</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="menu" aria-label="Menu principal">
+            <div class="brand">
+                <div class="logo-placeholder" aria-label="Logotipo">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="12" cy="12" r="12" fill="#ffffff33"/>
+                        <path d="M12 4v16M4 12h16" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h1 class="site-title">Posto de Saúde</h1>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="agendamento">
+            <h2>Agende sua Consulta</h2>
+            <form id="agendamento-form" class="form">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Maria Silva" required>
+
+                <label for="especialidade">Especialidade</label>
+                <select id="especialidade" name="especialidade" required>
+                    <option value="">Selecione</option>
+                    <option value="Clinica Geral">Clínica Geral</option>
+                    <option value="Pediatria">Pediatria</option>
+                    <option value="Odontologia">Odontologia</option>
+                    <option value="Enfermagem">Enfermagem</option>
+                    <option value="Vacinacao">Vacinação</option>
+                </select>
+
+                <label for="data">Data</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="hora">Hora</label>
+                <select id="hora" name="hora" required></select>
+
+                <button type="submit" class="btn">Agendar</button>
+            </form>
+
+            <div id="mensagem" class="mensagem" role="status" aria-live="polite"></div>
+        </section>
+
+        <section class="agenda">
+            <h3>Consultas Agendadas no Dia</h3>
+            <ul id="lista-agendamentos" class="lista-agendamentos"></ul>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
